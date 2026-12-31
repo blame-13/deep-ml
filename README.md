@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 13 problems · 1 labs · 0 math · 0 intuition
+**15** solved · 14 problems · 1 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-26 | [solution](problems/0003-reshape-matrix) |
 | [Scalar Multiplication of a Matrix](https://www.deep-ml.com/problems/5) | easy | 2026-12-26 | [solution](problems/0005-scalar-multiplication-of-a-matrix) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-26 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Implement K-Nearest Neighbors](https://www.deep-ml.com/problems/173) | medium | 2026-12-31 | [solution](problems/0173-implement-k-nearest-neighbors) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-11-15 | [solution](problems/1219-one-training-step) |
 
 ## Labs
